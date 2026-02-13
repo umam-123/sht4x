@@ -1,0 +1,7 @@
+# Build artifacts
+*.o
+*.exe
+*.out
+
+# Test mock environment (local dev only)
+tests/

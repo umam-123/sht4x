@@ -1,0 +1,36 @@
+{
+    "name": "sht4x",
+    "description": "Sensirion SHT4x (SHT40/SHT41/SHT45) digital temperature and humidity sensor driver for RT-Thread",
+    "description_zh": "Sensirion SHT4x (SHT40/SHT41/SHT45) 数字温湿度传感器驱动",
+    "version": "v1.0.0",
+    "license": "Apache-2.0",
+    "repository": "https://github.com/umam-123/sht4x",
+    "category": "peripherals/sensors",
+    "author": {
+        "name": "Uma"
+    },
+    "keywords": [
+        "sensor",
+        "sht4x",
+        "sht40",
+        "sht41",
+        "sht45",
+        "sensirion",
+        "i2c",
+        "temperature",
+        "humidity",
+        "dewpoint"
+    ],
+    "site": [
+        {
+            "version": "v1.0.0",
+            "URL": "https://github.com/umam-123/sht4x/archive/refs/tags/v1.0.0.zip",
+            "filename": "sht4x-v1.0.0.zip"
+        },
+        {
+            "version": "latest",
+            "URL": "https://github.com/umam-123/sht4x/archive/refs/heads/master.zip",
+            "filename": "sht4x-master.zip"
+        }
+    ]
+}
